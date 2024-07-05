@@ -10,14 +10,14 @@ Welcome to the COM437 wiki!
  
 ![4](https://github.com/R2D207/COM437/assets/174751019/14fc000c-1662-412c-a7b7-531737b6db7c)
 
-### 3. NOTE: Installing an OS require an .ISO file, our VM is not preloaded with no OS and that is why is required to have the program downloaded previously, we can download this type of file from the internet by searching for the specific OS that we want to create in our VM.
+### 3. NOTE: Installing an OS require an .ISO file, our VM is not preloaded with an OS, so, is required to have the program downloaded previously, we can get this type of file from the internet by searching for the specific OS that we want to create in our VM.
  
 ![1](https://github.com/R2D207/COM437/assets/174751019/3658cb38-eccb-465d-af8b-73362f154ae3)
 
 ### 4. NOTE: Make sure you download the extension .ISO for the OS that you choose.
 ![2](https://github.com/R2D207/COM437/assets/174751019/2638b56b-47a1-4672-b8a3-e9aa5e58eeeb)
  
-### 5. The next step is to select the RAM memory that will be assigned to our VM, think on this like you are building a computer and you have to assign these options; then choose the number of CPUs that you would like to assign, and then click "Next”. 
+### 5. The next step is to select the RAM memory that will be assigned to our VM, pretend you are building a computer, and you have to assign these options; then choose the number of CPUs that you would like to have, and then click "Next”. 
 Note: The Box Enable EFI may be previously checked depending on the OS that you are installing, i.e. for Windows will be checked beforehand.
  
 ![5](https://github.com/R2D207/COM437/assets/174751019/39235ce7-2c3e-4ebe-bcbf-d6aec8a86285)
@@ -34,11 +34,11 @@ Note: The Box Enable EFI may be previously checked depending on the OS that you 
  
 ![8](https://github.com/R2D207/COM437/assets/174751019/02be8aa2-7152-4896-8dbd-9722f284e024)
 
-### 9. A window will appear with a warning that the machine failed to boot, this is because we need the drive to install the program that run the OS, as we recall, we downloaded the OS earlier on, or we can download the new OS at this point prior we can continue. As soon as the OS file .iso in downloaded click on the DVD field and select the OTHER folder icon, a new window will pop, select the download file folder in your computer and select the file .ISO for the OS that we download for our VM, then click “Open”.
+### 9. A window will appear with a warning that the "machine failed to boot", this is because we need the drive to install the program that run the OS, as we recall, we downloaded the OS earlier on, if you didn't, we can download the new OS before you can continue. As soon as the OS program with the .iso extension in downloaded click on the DVD field and select the "OTHER" folder icon, a new window will pop, select the download file folder in your computer and select the file with the ".ISO" extension for the OS that we downloaded, then click “Open”.
 
 ![9](https://github.com/R2D207/COM437/assets/174751019/6db89c87-1956-4534-a34e-31e57e339847)
  
-### 10. A new window will open, select “try or Install Ubuntu” and then click “enter”.
+### 10. A new window will open, select “try or Install Ubuntu” and then click “Enter”.
  
 ![10](https://github.com/R2D207/COM437/assets/174751019/e8ec861d-bbfb-4ea4-9d23-1d5814556410)
 
@@ -58,15 +58,15 @@ Note: The Box Enable EFI may be previously checked depending on the OS that you 
  
 ![15](https://github.com/R2D207/COM437/assets/174751019/c430846a-10bc-48b1-8cc9-4f52adce6bb4)
 
-### 15. By clicking in “erase disc and install Ubuntu” will delete if pre-existing files were loaded for that OS. Then click “Next”
+### 15. By clicking in “erase disc and install Ubuntu” it will delete the files if they pre-exist. Then click “Next”
  
 ![16](https://github.com/R2D207/COM437/assets/174751019/f09192bd-155e-433d-966b-c0281af06a04)
 
-### 16. Now create your username and password for your new account, then click “Next”.
+### 16. Now, you can create your username and password for your new account, then click “Next”.
 
 ![17](https://github.com/R2D207/COM437/assets/174751019/d69cfefd-442e-44a2-982d-7e4d1b72a364)
  
-### 17. The last screen will show you a review of your choices prior the final installation, then click “Install”.
+### 17. The last screen will show you a review of your choices as the last step installation, then click “Install”.
  
 ![18](https://github.com/R2D207/COM437/assets/174751019/b2c87d6e-a30b-4ee6-a316-fcbbf3a0b484)
 
@@ -74,19 +74,19 @@ Note: The Box Enable EFI may be previously checked depending on the OS that you 
  
 ![20](https://github.com/R2D207/COM437/assets/174751019/8a3ed108-7d5e-4342-afd6-f5f5e8b55d94)
 
-### 19. After installation is complete, you will see the new window where you will use the user's information, then press “Enter”.
+### 19. After installation is complete, you will see the new window where you will use your log in information, then press “Enter”.
  
 ![21](https://github.com/R2D207/COM437/assets/174751019/efc2be5d-5ec9-4f36-9233-db84de1c22a6)
 
-### 20. Now you are good to go with your new OS in your Virtual machine.
+### 20. You are good to go with your new OS in your Virtual machine!
 
 ![22](https://github.com/R2D207/COM437/assets/174751019/f2b61a29-4bc2-4457-b8b6-b1355435260b)
 
-### 21. After finish with the current OS, you need to it down, click on the battery icon on the top right corner of the screen and select “Power Off”, this will take you to the main screen of your VM.
+### 21. After finish with the current OS, you need to shoot it down by clicking on the battery icon, located on the top right corner of the screen, and then select “Power Off”, this will take you to the main screen of your VM.
 
 ![23](https://github.com/R2D207/COM437/assets/174751019/ef037a72-6c74-4186-92d4-4b63f7b861c7) 
 
-### Then you can select other OS to work with and then click on “Start”.
+### If you need to continue working, you can select any other OS to work with, and then click “Start”.
  
 ![24](https://github.com/R2D207/COM437/assets/174751019/df078772-627a-4489-aeb2-f2def16efbda)
 
