@@ -1,5 +1,5 @@
 # Instructions to install an Android Sdk in Android studio
-## Before we start workking in developing mobile applications, there are a couple of programs that need to be installed in your computer:
+## Before we start working in developing mobile applications, there are a couple of programs that need to be installed in your computer:
 ### Install Java JDK 8, this program is used by Android Studio, so is required to have installed in your PC if is not already install.
 * **Download Source:** https://www.oracle.com/java/technologies/downloads/?er=221886#java8.
 <img width="866" alt="Java" src="https://github.com/user-attachments/assets/667fe471-bcca-4bbb-a159-1b3ffbdf77af">
@@ -44,3 +44,7 @@
 
 ## References
 ### _uCertify. “Sign In.” UCertify, www.ucertify.com/app/?func=load_course&course=android&class_code=08vy7. Accessed 14 July 2024.‌_
+
+### _Android Studio. “Download Android Studio and SDK Tools.” Android Developers, 2019, developer.android.com/studio.‌_
+
+### _“Download the Latest Java LTS Free.” Oracle.com, 2021, www.oracle.com/java/technologies/downloads/?er=221886#java8. Accessed 14 July 2024._
